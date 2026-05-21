@@ -12,7 +12,7 @@
 ## Tech Stack
 
 ### Mobile Development
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Flutter Flame](https://img.shields.io/badge/Flame-%F0%9F%94%A5-orange?style=flat&logo=flame&logoColor=white)
 
 ### Architecture & State Management
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-000000?style=flat-square) ![MVVM](https://img.shields.io/badge/MVVM-FF6F00?style=flat-square) ![Riverpod](https://img.shields.io/badge/Riverpod-6C63FF?style=flat-square) ![BLoC](https://img.shields.io/badge/BLoC-0175C2?style=flat-square) ![CI/CD](https://img.shields.io/badge/CI/CD-222222?style=flat-square&logo=githubactions&logoColor=white)
